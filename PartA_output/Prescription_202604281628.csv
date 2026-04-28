@@ -1,0 +1,4 @@
+"appointment_id","medicine_id","prescription_dosage","prescription_duration"
+1001,201,Twice daily,"5 days"
+1002,202,Once daily,"7 days"
+1003,203,After meals,"10 days"

@@ -1,0 +1,4 @@
+"bill_id","appointment_id","bill_amount","payment_status"
+301,1001,500,Paid
+302,1002,300,Pending
+303,1003,700,Paid

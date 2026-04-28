@@ -1,0 +1,4 @@
+"appointment_id","patient_id","doctor_id","appointment_date","diagnosis","treatment","appointment_time"
+1001,1,101,"2026-04-20","10:30:00",Chest Pain,Medication
+1002,2,102,"2026-04-22","14:00:00",Skin Allergy,Ointment
+1003,3,103,"2026-04-25","09:15:00",Knee Pain,Physiotherapy

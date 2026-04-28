@@ -1,0 +1,7 @@
+"appointment_id","patient_id","appointment_date","appointment_time","status"
+1001,1,"2026-04-20","10:30:00",Completed
+1002,2,"2026-04-21","11:00:00",Completed
+1003,3,"2026-04-22","09:30:00",Completed
+1004,4,"2026-04-23","14:00:00",Completed
+1005,5,"2026-04-24","15:15:00",Completed
+1006,6,"2026-04-25","12:45:00",Completed
